@@ -9,6 +9,10 @@ requirements = []
 path = 'contracts/Climate-Indexed-Crop-Insurance.clar'
 clarity_version = 3
 epoch = 3.1
+[contracts.policy-risk-scoring]
+path = 'contracts/policy-risk-scoring.clar'
+clarity_version = 3
+epoch = 3.1
 [repl.analysis]
 passes = ['check_checker']
 
